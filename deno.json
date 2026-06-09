@@ -1,0 +1,16 @@
+{
+  "tasks": {
+    "dev:server": "deno run -P --watch server.ts",
+    "dev:client": "deno run -P --watch ./client/main.ts"
+  },
+  "permissions": {
+    "default": {
+      "net": {
+        "allow": true
+      },
+      "read": {
+        "allow": true
+      }
+    }
+  }
+}
